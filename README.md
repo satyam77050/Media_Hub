@@ -1,6 +1,6 @@
 <<<<<<< HEAD
-# MediaNest
-MediaNest – A simple and efficient cloud-based platform for uploading, storing, and managing images and videos with seamless access and sharing. 
+# Media_Hub
+Media_Hub – A simple and efficient cloud-based platform for uploading, storing, and managing images and videos with seamless access and sharing. 
 =======
 # Build cloudinary AI powered SAAS
 
